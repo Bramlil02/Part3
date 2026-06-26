@@ -13,7 +13,6 @@ namespace Part2
 {//start of namespace
     public class Username
     {//start of class
-
         public string Submit_name(TextBox Username, ListView chats)
         {//start of method
 
@@ -158,4 +157,5 @@ namespace Part2
     }//end of class
 
 }//end of namespace
+
 

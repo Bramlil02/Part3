@@ -1,17 +1,13 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Data.SqlClient;
-using System.Linq;
-using System.Security.Policy;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
 
-namespace Part2
-{
-    public class Tasks
-    {
+namespace demo
+{//start of namespace
+    public class tasks
+    {//start of the class
+
         //global connection string , with variable declaration
         string connection = @"Data source=(localdb)\MSSQLLocalDB;Database=master";
 
@@ -251,5 +247,3 @@ namespace Part2
 
     }//end of class
 }//end of namespace
-    
-
