@@ -2,13 +2,13 @@
 
 namespace Part2
 {
-    public class Quiz_Question_Load
+    public class Quiz_Question
     {
         // Populates the provided questions list with predefined quiz questions and answers
         public void autoLoadQuiz(ref List<Question_in_quiz> questions)
         {
             // Initialize the list with a set of cybersecurity-related questions
-            questions = new List<Question_in_quiz>()
+            questions = new List<Quiz_Question>()
             {
                 new Question_in_quiz
                 {

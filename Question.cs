@@ -3,7 +3,8 @@
 namespace Part2
 
 {
-    public class Question_in_quiz
+    public class Question
+
     {
         // The text of the quiz question
         public string Text { get; set; }
